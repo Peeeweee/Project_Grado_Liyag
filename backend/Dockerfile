@@ -8,7 +8,7 @@ RUN npm install --omit=dev
 # Copy backend source, DB schema, and seed catalog
 COPY backend/src ./src
 COPY database/init.sql ./database/init.sql
-COPY src/data.js src/data_campuses.js ./seed-data/
+COPY src/data*.js ./seed-data/
 
 RUN chown -R node:node /app
 USER node

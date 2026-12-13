@@ -1,4 +1,8 @@
 import { EXTRA_CURRICULUMS, CAMPUS_CATALOG } from './data_campuses.js';
+import { COE_CDM_CURRICULUMS } from './data_prospectuses_coe_cdm.js';
+import { CBA_CAEC_CT_CURRICULUMS } from './data_prospectuses_cba_caec_ct.js';
+import { CED_CTET_CURRICULUMS } from './data_prospectuses_ced_ctet.js';
+import { CARS_CURRICULUMS } from './data_prospectuses_cars.js';
 
 export { CAMPUS_CATALOG };
 
@@ -1802,6 +1806,10 @@ export const CURRICULUMS = {
         }
     ],
     ...EXTRA_CURRICULUMS,
+    ...COE_CDM_CURRICULUMS,
+    ...CBA_CAEC_CT_CURRICULUMS,
+    ...CED_CTET_CURRICULUMS,
+    ...CARS_CURRICULUMS,
     "Custom (Manual Input)": [
         {
             name: "Semester 1",
